@@ -1,0 +1,435 @@
+/* My Rentals */
+.page-07-my-rentals {
+  align-content: stretch;
+  align-items: flex-start;
+  background-color: var(--bg,#f8f8f4);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 12px;
+  position: relative;
+  width: 100%;
+  min-height: 2480px;
+}
+
+.layout-23 {
+  color: var(--ink,#161918);
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -3.2px;
+  line-height: 0;
+  position: relative;
+  width: 700px;
+  word-break: break-word;
+}
+
+.frame-213 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--inverse,#161918);
+  border-radius: 999px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+  overflow: clip;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  padding-right: 10px;
+  padding-top: 10px;
+  position: relative;
+}
+
+.frame-214 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--accent,#e8f85c);
+  border-radius: 999px;
+  display: flex;
+  flex-shrink: 0;
+  overflow: clip;
+  padding-bottom: 2px;
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 2px;
+  position: relative;
+}
+
+.frame-215 {
+  align-content: stretch;
+  align-items: center;
+  border-radius: 999px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+  overflow: clip;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  padding-right: 10px;
+  padding-top: 10px;
+  position: relative;
+}
+
+.frame-216 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--surface,white);
+  border-radius: 999px;
+  display: flex;
+  flex-shrink: 0;
+  overflow: clip;
+  padding-bottom: 2px;
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 2px;
+  position: relative;
+}
+
+.upcoming {
+  align-content: stretch;
+  align-items: flex-start;
+  background-color: var(--brand,#303f69);
+  border-radius: 28px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 32px;
+  overflow: clip;
+  padding: 12px;
+  position: relative;
+  width: 100%;
+}
+
+.frame-217 {
+  border-radius: 22px;
+  flex-shrink: 0;
+  height: 482px;
+  overflow: clip;
+  position: relative;
+  width: 560px;
+}
+
+.asset-8 {
+  border-radius: 22px;
+  height: 100%;
+  inset: 0;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+}
+
+.frame-218 {
+  align-content: stretch;
+  align-items: center;
+  background-color: white;
+  border-radius: 999px;
+  display: flex;
+  gap: 8px;
+  left: 16px;
+  overflow: clip;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 8px;
+  position: absolute;
+  top: 16px;
+}
+
+.copy-145 {
+  color: #171a17;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.07px;
+  line-height: 20px;
+  position: relative;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.frame-219 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 1px;
+  overflow: clip;
+  padding-bottom: 20px;
+  padding-right: 20px;
+  padding-top: 24px;
+  position: relative;
+}
+
+.frame-220 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 8px;
+  overflow: clip;
+  position: relative;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.copy-146 {
+  color: var(--accent,#e8f85c);
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.96px;
+  line-height: 16px;
+  position: relative;
+  text-transform: uppercase;
+}
+
+.copy-147 {
+  color: white;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -2.34px;
+  line-height: 56px;
+  position: relative;
+}
+
+.copy-148 {
+  color: rgba(255,255,255,0.7);
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.128px;
+  line-height: 24px;
+  position: relative;
+}
+
+.frame-221 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 10px;
+  overflow: clip;
+  position: relative;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.frame-222 {
+  align-content: stretch;
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-style: normal;
+  gap: 10px;
+  overflow: clip;
+  position: relative;
+}
+
+.frame-223 {
+  align-content: stretch;
+  align-items: flex-start;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 2px;
+  overflow: clip;
+  padding-bottom: 14px;
+  padding-left: 18px;
+  padding-right: 18px;
+  padding-top: 14px;
+  position: relative;
+}
+
+.copy-149 {
+  color: var(--accent,#e8f85c);
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 64px;
+  font-weight: 500;
+  letter-spacing: -3.2px;
+  line-height: 66px;
+  position: relative;
+}
+
+.frame-224 {
+  align-content: stretch;
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-style: normal;
+  gap: 24px;
+  overflow: clip;
+  position: relative;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.copy-150 {
+  color: rgba(255,255,255,0.6);
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.07px;
+  line-height: 20px;
+  position: relative;
+}
+
+.frame-225 {
+  align-content: stretch;
+  align-items: center;
+  border-color: rgba(255,255,255,0.3);
+  border-radius: 999px;
+  border-style: solid;
+  border-width: 1px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+  overflow: clip;
+  padding-bottom: 16px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 16px;
+  position: relative;
+}
+
+.frame-226 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 16px;
+  overflow: clip;
+  padding-top: 40px;
+  position: relative;
+  width: 100%;
+}
+
+.copy-151 {
+  color: var(--ink,#161918);
+  flex-shrink: 0;
+  font-size: 36px;
+  letter-spacing: -1.26px;
+  line-height: 40px;
+  position: relative;
+}
+
+.frame-227 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--surface-2,#efefe9);
+  border-radius: 22px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 24px;
+  overflow: clip;
+  padding: 12px;
+  position: relative;
+  width: 100%;
+}
+
+.frame-228 {
+  border-radius: 16px;
+  flex-shrink: 0;
+  height: 112px;
+  position: relative;
+  width: 180px;
+}
+
+.frame-229 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  font-style: normal;
+  gap: 6px;
+  min-width: 1px;
+  overflow: clip;
+  position: relative;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.frame-230 {
+  align-content: stretch;
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 32px;
+  overflow: clip;
+  position: relative;
+}
+
+.frame-231 {
+  align-content: stretch;
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 6px;
+  overflow: clip;
+  position: relative;
+}
+
+.frame-232 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--surface,white);
+  border-radius: 999px;
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+  overflow: clip;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  position: relative;
+}
+
+.frame-233 {
+  align-content: stretch;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 20px;
+  overflow: clip;
+  padding-top: 56px;
+  position: relative;
+  width: 100%;
+}
+
+.fav-3 {
+  align-content: stretch;
+  align-items: center;
+  background-color: var(--accent,#e8f85c);
+  border-radius: 999px;
+  display: flex;
+  overflow: clip;
+  padding: 8px;
+  position: absolute;
+  right: 13.67px;
+  top: 12px;
+}
+
+[data-theme="dark"] .copy-150 { color: rgb(255 255 255 / 78%); }

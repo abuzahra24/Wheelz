@@ -1,0 +1,8 @@
+.signin-art .auth-photo { object-position:53% center; }
+.signin-art { min-height:1000px; }
+.signin-art::after { background:linear-gradient(180deg,#303f69e0 0%,#303f6940 43%,#13192635 68%,#171a27d6 100%); }
+[data-page="signin"] .auth-form > .action-pill { margin-top:10px; }
+@media (max-width:767px) {
+  .signin-art { min-height:210px; }
+  .signin-art .auth-photo { object-position:center 63%; }
+}

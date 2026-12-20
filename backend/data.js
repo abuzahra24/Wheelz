@@ -1,0 +1,16 @@
+const vehicles = [
+  { id: 'corniche-compact', name: 'Corniche Compact', provider: 'Sea Gate Rentals', type: 'agency', point: 'sidi-gaber', gearbox: 'automatic', seats: 5, doors: 4, rate: 1250, deposit: 4000, km: 150, rating: 4.8, count: 126, driver: true, includedDriver: false, image: 'car-compact-silver', licence: 1 },
+  { id: 'stanley-city-hatch', name: 'Stanley City Hatch', provider: 'Stanley Car Hire', type: 'host', point: 'san-stefano', gearbox: 'manual', seats: 4, doors: 5, rate: 980, deposit: 3000, km: 120, rating: 4.6, count: 58, driver: false, includedDriver: false, image: 'car-hatch-red', licence: 1 },
+  { id: 'montaza-crossover', name: 'Montaza Crossover', provider: 'Montaza Host', type: 'host', point: 'sidi-gaber', gearbox: 'automatic', seats: 5, doors: 5, rate: 1850, deposit: 5000, km: 180, rating: 4.9, count: 41, driver: true, includedDriver: false, image: 'car-crossover-blue', licence: 1 },
+  { id: 'borg-family-suv', name: 'Borg Family SUV', provider: 'Borg Airport Rentals', type: 'agency', point: 'borg-el-arab', gearbox: 'automatic', seats: 7, doors: 5, rate: 2450, deposit: 6000, km: 200, rating: 4.7, count: 89, driver: true, includedDriver: false, image: 'car-suv-white', licence: 2 },
+  { id: 'agami-family-van', name: 'Agami Family Van', provider: 'Agami Rentals', type: 'agency', point: 'borg-el-arab', gearbox: 'automatic', seats: 8, doors: 5, rate: 2150, deposit: 6000, km: 200, rating: 4.5, count: 33, driver: true, includedDriver: false, image: 'car-van-grey', licence: 2 },
+  { id: 'gleem-executive', name: 'Gleem Executive', provider: 'Gleem Rentals', type: 'agency', point: 'san-stefano', gearbox: 'automatic', seats: 5, doors: 4, rate: 3200, deposit: 0, km: 180, rating: 5.0, count: 17, driver: true, includedDriver: true, image: 'car-sedan-black', licence: 1 },
+  { id: 'miami-compact', name: 'Miami Compact', provider: 'Sea Gate Rentals', type: 'agency', point: 'sidi-gaber', gearbox: 'automatic', seats: 5, doors: 4, rate: 1190, deposit: 3500, km: 150, rating: 4.5, count: 21, driver: false, includedDriver: false, image: 'car-compact-silver', licence: 1 },
+  { id: 'smouha-hatch', name: 'Smouha Hatch', provider: 'Smouha Host', type: 'host', point: 'sidi-gaber', gearbox: 'manual', seats: 4, doors: 5, rate: 1020, deposit: 3000, km: 120, rating: 4.5, count: 12, driver: false, includedDriver: false, image: 'car-hatch-red', licence: 1 },
+  { id: 'mamoura-suv', name: 'Mamoura SUV', provider: 'Borg Airport Rentals', type: 'agency', point: 'borg-el-arab', gearbox: 'automatic', seats: 7, doors: 5, rate: 2375, deposit: 6000, km: 200, rating: 4.7, count: 10, driver: true, includedDriver: false, image: 'car-suv-white', licence: 2 },
+  { id: 'rasch-el-tin-sedan', name: 'Ras El Tin Sedan', provider: 'Sea Gate Rentals', type: 'agency', point: 'sidi-gaber', gearbox: 'automatic', seats: 5, doors: 4, rate: 1450, deposit: 4000, km: 150, rating: 4.7, count: 24, driver: false, includedDriver: false, image: 'car-sedan-black', licence: 1 },
+  { id: 'anfooshi-crossover', name: 'Anfooshi Crossover', provider: 'Montaza Host', type: 'host', point: 'san-stefano', gearbox: 'automatic', seats: 5, doors: 5, rate: 1650, deposit: 4500, km: 180, rating: 4.8, count: 18, driver: true, includedDriver: false, image: 'car-crossover-blue', licence: 1 }
+];
+
+
+module.exports = { vehicles };

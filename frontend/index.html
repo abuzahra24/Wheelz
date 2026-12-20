@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280">
+  <title>Home | Wheelz</title>
+  <script src="js/theme.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Manrope:wght@400;500;600;700&family=Old+Standard+TT&family=Playfair+Display:wght@700&family=Playfair+Display+SC&family=Raleway:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/pages/home-figma.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/home-figma.js"></script>
+</head>
+<body>
+<div class="page">
+
+  <!-- ============ HERO (1280 x 785) ============ -->
+  <div class="hero-image"><img src="assets/img/hero-corniche-1500.webp" alt="Car driving along the Alexandria Corniche"><span class="shade"></span></div>
+  <div class="hero-glow"></div>
+  <a class="logo" href="index.html">Wheelz</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="results.html">Cars</a>
+    <a href="#about">About us</a>
+    <a href="#contact">Contact us</a>
+    <a href="#areas">Location</a>
+  </nav>
+  <a class="book-now" href="results.html">Book Now</a>
+  <img class="hero-line" src="assets/figma/hero-line.svg" alt="">
+  <h1 class="hero-title">Find Your Perfect Car – Drive Alexandria In Comfort</h1>
+  <p class="hero-sub">Compare handpicked cars with the deposit, mileage and pickup point clear before you book.</p>
+  <a class="scroll-down" href="#about" aria-label="Scroll to About us"><img src="assets/figma/scroll-down.svg" alt=""></a>
+
+  <!-- ============ ABOUT ============ -->
+  <div class="badge" id="about">
+    <span class="b-gold"></span><span class="b-inner"></span><span class="b-gap b-gap-top"></span><span class="b-gap b-gap-bottom"></span>
+    <strong class="b-num" data-fleet-count>11</strong>
+    <span class="b-text">Cars <br>in our fleet</span>
+  </div>
+  <p class="label about-label">About Us</p>
+  <h2 class="about-title">Who We Are: Clear Prices, Trusted Cars, One Trip At A Time</h2>
+  <p class="about-text">At Wheelz, we believe every trip around Alexandria should start without surprises. We bring together trusted rental agencies and private hosts, and show the daily rate, the refundable deposit, the mileage allowance and the pickup point before you book. Whether you need a compact for the city, a family van for the weekend or a car with a driver from the airport, we help you compare and reserve the right car in minutes.</p>
+
+  <!-- ============ CATEGORY CARDS (loaded from the API) ============ -->
+  <div class="cards" data-category-cards>
+    <a class="card card-1" href="results.html?category=city"><img src="assets/img/tile-city-680.webp" alt=""><span class="shade s20"></span><span class="card-label">City Cars</span></a>
+    <a class="card card-2" href="results.html?category=family"><img src="assets/img/tile-family-680.webp" alt=""><span class="shade s20"></span><span class="card-label">Family Cars</span></a>
+    <a class="card card-3" href="results.html?category=suv"><img src="assets/img/tile-suv-680.webp" alt=""><span class="shade s38"></span><span class="card-label">SUVs</span></a>
+    <a class="card card-4" href="results.html?category=driver"><img src="assets/img/tile-driver-680.webp" alt=""><span class="shade s35"></span><span class="card-label">With Driver</span></a>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <p class="label services-label">Our Services</p>
+  <h2 class="services-title">Everything you need for an easy rental</h2>
+  <div class="svc-row svc-row-1">
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Free Cancellation</h3><p>Cancel any upcoming request from My Rentals before pickup and the voucher moves to your cancelled trips.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Airport Pickup</h3><p>Collect your car at Borg El Arab Airport arrivals, with the handover time and fee shown up front.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Clean Cars</h3><p>Every car is cleaned and checked by the agency or host before each handover, ready for your trip.</p></div>
+  </div>
+  <div class="svc-row svc-row-2">
+    <div class="svc"><img class="i36" src="assets/figma/icon-laundry.svg" alt=""><h3>Child Seats</h3><p>Add a child seat under extras while planning your rental and it will be fitted before pickup.</p></div>
+    <div class="svc"><img class="i34" src="assets/figma/icon-concierge.svg" alt=""><h3>Driver On Request</h3><p>Prefer not to drive? Many cars offer a professional driver for the whole trip at a daily price.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Full Protection</h3><p>Add full protection to reduce your liability, so small scratches never turn into a big bill.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>24/7 Support</h3><p>Our team answers calls and messages day and night if anything goes wrong on the road.</p></div>
+  </div>
+  <div class="svc-row svc-row-3">
+    <div class="svc"><img class="i-spa" src="assets/figma/icon-spa.svg" alt=""><h3>Station Handover</h3><p>Meet your car at Sidi Gaber Station, Gate 2, right after your train arrives from Cairo.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Host Delivery</h3><p>Private hosts can deliver the car to your address in Alexandria for a small fixed fee.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Clear Deposit</h3><p>The refundable deposit is shown on every car and is returned within three working days.</p></div>
+    <div class="svc"><img src="assets/figma/icon-window.svg" alt=""><h3>Instant Voucher</h3><p>Confirm your request and get a voucher code to show at the handover desk straight away.</p></div>
+  </div>
+
+  <!-- ============ WHY CHOOSE US + FAQ ============ -->
+  <div class="why-image"><img src="assets/img/keys-720.webp" alt="Car keys handed over at pickup"></div>
+  <img class="award" src="assets/figma/award.svg" alt="">
+  <p class="label why-label">Why choose us</p>
+  <h2 class="why-title">Transparent prices, trusted cars, real support</h2>
+  <div class="faq" data-faq>
+    <div class="faq-item"><button type="button"><span>What documents do I need?</span><img class="chev" src="assets/figma/chev.svg" alt=""></button><p>Bring your national ID or passport and a driving licence. Visitors also bring an International Driving Permit.</p></div>
+    <div class="faq-item"><button type="button"><span>When do I get my deposit back?</span><img class="chev" src="assets/figma/chev.svg" alt=""></button><p>The refundable deposit is released within 3 working days after an undamaged return.</p></div>
+    <div class="faq-item"><button type="button"><span>How does mileage work?</span><img class="chev" src="assets/figma/chev.svg" alt=""></button><p>Rentals are billed in 24-hour blocks from pickup, and the included kilometres follow the billed days.</p></div>
+    <div class="faq-item is-open"><button type="button"><span>How can I book?</span><img class="chev" src="assets/figma/chev.svg" alt=""></button><p>Booking is easy through our website. Simply choose your dates and pickup point, select your car, and confirm the request to get your voucher</p></div>
+  </div>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <p class="label testi-label">Testimonials</p>
+  <h2 class="testi-title">What our clients say</h2>
+  <button class="arrow arrow-prev" type="button" aria-label="Previous review"><img class="theme-light" src="assets/figma/arrow-l.svg" alt=""><img class="theme-dark" src="assets/figma/arrow-l-dark.svg" alt=""></button>
+  <button class="arrow arrow-next" type="button" aria-label="Next review"><img class="theme-light" src="assets/figma/arrow-r.svg" alt=""><img class="theme-dark" src="assets/figma/arrow-r-dark.svg" alt=""></button>
+  <div class="reviews" data-reviews>
+    <article class="review review-1">
+      <img class="texture" src="assets/figma/card-texture.png" alt="">
+      <div class="who">
+        <img class="avatar theme-light" src="assets/figma/avatar-1.png" alt=""><img class="avatar theme-dark" src="assets/figma/avatar-1-dark.png" alt="">
+        <div><strong>Karim</strong><p class="meta"><span>Verified renter</span><b>3 rentals</b></p><p class="stars"><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><small>2 weeks ago</small></p></div>
+      </div>
+      <p class="quote">The car was ready at Sidi Gaber Station on time, and my deposit was back in two days</p>
+      <span class="g-badge"><img src="assets/figma/google.svg" alt="Google review"></span>
+    </article>
+    <article class="review review-2">
+      <img class="texture" src="assets/figma/card-texture.png" alt="">
+      <div class="who">
+        <img class="avatar theme-light" src="assets/figma/avatar-2.png" alt=""><img class="avatar theme-dark" src="assets/figma/avatar-2-dark.png" alt="">
+        <div><strong>Nadia</strong><p class="meta"><span>Verified renter</span><b>5 rentals</b></p><p class="stars"><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><img src="assets/figma/star.svg" alt=""><small>1 month ago</small></p></div>
+      </div>
+      <p class="quote medium">The family SUV was spotless and the price I paid was exactly the one shown online.</p>
+      <span class="g-badge"><img src="assets/figma/google.svg" alt="Google review"></span>
+    </article>
+  </div>
+  <img class="dots theme-light" src="assets/figma/dots.svg" alt=""><img class="dots theme-dark" src="assets/figma/dots-dark.svg" alt="">
+
+  <!-- ============ SERVICE AREAS ============ -->
+  <p class="label areas-label" id="areas">Pickup Points</p>
+  <h2 class="areas-title">Explore Our Pickup Points Across Alexandria</h2>
+  <p class="areas-text">Pick up your car where your trip starts. Meet the agency at Sidi Gaber Station, collect it at Borg El Arab Airport, choose San Stefano on the Corniche, or ask a private host to deliver it to your address.</p>
+  <img class="area-line theme-light" src="assets/figma/area-line.svg" alt=""><img class="area-line theme-dark" src="assets/figma/area-line-dark.svg" alt="">
+  <div class="area-img area-right"><img src="assets/img/handover-station-1680.webp" alt=""><span class="shade s20"></span></div>
+  <div class="area-img area-main"><img src="assets/img/northcoast-sunset-1040.webp" alt="Rental car at sunset on the Alexandria coast"></div>
+  <p class="area-name">Sidi Gaber</p>
+  <div class="area-img area-left"><img src="assets/img/corniche-side-880.webp" alt=""><span class="shade s20"></span></div>
+  <span class="area-dash"></span>
+  <p class="area-find">Find <br>your pickup</p>
+
+  <!-- ============ CTA ============ -->
+  <div class="cta" id="contact"></div>
+  <p class="cta-text">Discover your ideal car effortlessly—browse our curated fleet and enjoy clear prices and easy pickup.</p>
+  <a class="cta-button" href="results.html">Contact Us Today to book your car</a>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="f-logo">Wheelz</p>
+    <i class="f-dot" style="left:302px;top:47px"></i><a class="f-link" style="left:321px;top:38px" href="index.html">Home</a>
+    <i class="f-dot" style="left:302px;top:93px"></i><a class="f-link" style="left:321px;top:84px" href="results.html">Cars</a>
+    <i class="f-dot" style="left:302px;top:139px"></i><a class="f-link" style="left:321px;top:130px" href="#about">About Us</a>
+    <i class="f-dot" style="left:465px;top:47px"></i><a class="f-link" style="left:484px;top:38px" href="#contact">Contact Us</a>
+    <i class="f-dot" style="left:465px;top:93px"></i><a class="f-link" style="left:484px;top:84px" href="#areas">Locations</a>
+    <i class="f-dot" style="left:465px;top:139px"></i><a class="f-link" style="left:484px;top:130px" href="#about">Privacy policy</a>
+    <p class="f-link f-bold" style="left:673px;top:38px">Contact Info</p>
+    <img class="f-icon" style="left:670px;top:87px;width:16px;height:16px" src="assets/figma/phone.svg" alt="">
+    <p class="f-link" style="left:693px;top:84px">+20 3 555 0199</p>
+    <img class="f-icon" style="left:672px;top:134px;width:12px;height:12px" src="assets/figma/pin.svg" alt="">
+    <p class="f-link" style="left:693px;top:130px">Alexandria, Egypt</p>
+    <i class="f-dot" style="left:987px;top:47px"></i><p class="f-link" style="left:1006px;top:38px">hello@wheelz.eg</p>
+    <i class="f-dot" style="left:987px;top:93px"></i><p class="f-link" style="left:1006px;top:84px">support@wheelz.eg</p>
+    <i class="f-dot" style="left:987px;top:139px"></i><p class="f-link" style="left:1006px;top:130px">hosts@wheelz.eg</p>
+    <div class="f-bar">
+      <p class="f-copy">© 2026 Wheelz car rental. All Rights Reserved.</p>
+      <img class="f-social" style="left:1082.6px" src="assets/figma/social-1.svg" alt="">
+      <img class="f-social" style="left:1130.9px" src="assets/figma/social-2.svg" alt="">
+      <img class="f-social" style="left:1179.2px" src="assets/figma/social-3.svg" alt="">
+      <img class="f-social-icon" src="assets/figma/footer-icon.svg" alt="">
+    </div>
+  </footer>
+</div>
+</body>
+</html>

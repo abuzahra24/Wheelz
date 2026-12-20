@@ -1,0 +1,12 @@
+{
+  "name": "wheelz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wheelz — car rental web app for Alexandria (frontend + Node/Express/MongoDB backend)",
+  "scripts": {
+    "postinstall": "npm install --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "dev": "npm run dev --prefix backend",
+    "start": "npm start --prefix backend"
+  }
+}

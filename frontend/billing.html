@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billing | Wheelz</title>
+  <script src="js/theme.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/account.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <script defer src="js/store.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/account.js"></script>
+  <script defer src="js/motion.js"></script>
+</head>
+<body data-page="billing">
+    <nav data-node-id="4:37" data-name="NavBar" aria-label="Main navigation" class="nav-bar-2">
+      <a data-node-id="3:19" data-name="Logo" href="index.html" aria-label="Wheelz home" class="logo">
+        <div data-node-id="7:36" data-name="mark" class="mark">
+          <img alt="" src="assets/icons/mark.svg" class="asset-2">
+        </div>
+        <h3 data-node-id="3:18" class="copy-97">Wheelz</h3>
+      </a>
+      <div data-node-id="12:64" data-name="links" class="links">
+        <a data-node-id="12:65" href="results.html" class="copy-94">Cars</a>
+        <a data-node-id="12:66" href="index.html#pickup-points" class="copy-94">Pickup points</a>
+        <a data-node-id="12:67" href="index.html#faq" class="copy-94">How it works</a>
+        <a data-node-id="12:68" data-name="more" href="index.html#faq" class="more">
+          <p data-node-id="12:69" class="copy-94">Help</p>
+          <div data-node-id="12:70" data-name="icon/chev" class="icon-chev">
+            <img alt="" src="assets/icons/icon-chev.svg" class="asset-2">
+          </div>
+        </a>
+      </div>
+      <div data-node-id="12:72" data-name="actions" class="actions">
+        <button data-node-id="12:73" data-name="theme-toggle" type="button" aria-label="Toggle dark theme" data-theme-toggle class="theme-toggle-2">
+          <div data-node-id="12:74" data-name="icon/moon" class="icon-moon">
+            <img alt="" src="assets/icons/icon-moon.svg" class="asset-2">
+          </div>
+        </button>
+        <a data-node-id="3:24" data-name="Button/Primary" href="results.html" class="button-primary">
+          <p data-node-id="12:31" class="copy-3">Compare cars</p>
+          <div data-node-id="12:32" data-name="circle" class="circle">
+            <div data-node-id="12:33" data-name="icon/arrowUR" class="icon-arrow-ur">
+              <img alt="" src="assets/icons/icon-arrow-ur.svg" class="asset-2">
+            </div>
+          </div>
+        </a>
+      </div>
+    </nav>
+  <main class="account-layout" data-ui>
+    <nav class="account-section-links" aria-label="Account sections"><a href="account.html">Account details</a><a href="billing.html" aria-current="page">Billing</a><a href="rentals.html">My Rentals</a></nav>
+    <div class="account-content" hidden>
+      <h1>Billing</h1>
+      <section class="account-panel" aria-labelledby="billing-title">
+          <h2 id="billing-title">Billing information</h2>
+          <p class="account-note">Wheelz rentals are paid at pickup. Billing details are saved on this browser.</p>
+          <form data-account-form="billing">
+            <label>Billing name<input name="name" autocomplete="billing name" maxlength="160" required></label>
+            <label>Billing email<input name="email" type="email" autocomplete="billing email" maxlength="254" required></label>
+            <label class="account-wide">Billing address<textarea name="address" autocomplete="billing street-address" rows="2" maxlength="300"></textarea></label>
+            <div class="account-form-actions"><button type="submit">Save billing details</button><p role="status"></p></div>
+          </form>
+        </section>
+        <section class="account-panel" aria-labelledby="charges-title">
+          <h2 id="charges-title">Rental charges</h2>
+          <p class="account-note">Amounts show the cash due at pickup, including any refundable deposit.</p>
+          <p class="account-empty" data-billing-empty>Confirmed requests will appear here with a link to their voucher.</p>
+          <ul class="account-charges" data-billing-charges hidden></ul>
+        </section>
+    </div>
+  </main>
+</body>
+</html>

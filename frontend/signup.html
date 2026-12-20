@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account | Wheelz</title>
+  <script src="js/theme.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/signup.css">
+  <script defer src="js/images.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/signup.js"></script>
+  <link rel="stylesheet" href="css/motion.css">
+  <script defer src="js/motion.js"></script>
+</head>
+<body data-page="signup">
+  <main class="auth-layout">
+    <aside class="auth-art signup-art" aria-label="Renting with Wheelz">
+      <img class="auth-photo" src="assets/img/handover-station.webp" alt="A host handing over a rental car at the train station" srcset="assets/img/handover-station-180.webp 180w, assets/img/handover-station-380.webp 380w, assets/img/handover-station-760.webp 760w, assets/img/handover-station-1680.webp 1680w, assets/img/handover-station-3360.webp 3360w" sizes="(max-width: 767px) 370px, 680px" decoding="async" fetchpriority="high">
+      <a href="index.html" class="auth-logo" aria-label="Wheelz home"><img src="assets/logo.svg" alt="Wheelz"></a>
+      <p class="t-display-l auth-headline">Rent with the real <span>price in view</span></p>
+      <div class="auth-art-bottom">
+        <p class="auth-quote"><span class="auth-stars" aria-hidden="true">★★★★★</span> 4.9 from 1,200+ demo rentals</p>
+        <div class="auth-preview auth-benefits">
+          <p class="t-mono-label">With a Wheelz account</p>
+          <ul>
+            <li><span><i data-icon="key"></i></span><div><strong>Faster handover</strong><small>ID checked before you arrive</small></div></li>
+            <li><span><i data-icon="calendar"></i></span><div><strong>Saved dates &amp; cars</strong><small>Pick up a quote on any device</small></div></li>
+            <li><span><i data-icon="shield"></i></span><div><strong>Deposit tracking</strong><small>See when your EGP comes back</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+    <section class="auth-content">
+      <div class="auth-panel">
+        <div class="auth-steps t-mono-label"><span data-step-label="account" aria-current="step">1 · Account</span><span data-step-label="documents">2 · ID &amp; licence</span></div>
+        <div id="account-step">
+          <h1 class="t-h1">Create your account</h1>
+          <p class="auth-intro">Takes a minute. Add your ID and licence next — or later, before pickup.</p>
+          <div class="auth-role" role="group" aria-label="Account type">
+            <button type="button" data-role="renter" aria-pressed="true"><i data-icon="car"></i>I want to rent</button>
+            <button type="button" data-role="provider" aria-pressed="false"><i data-icon="building"></i>I rent out cars</button>
+          </div>
+          <div class="auth-providers">
+            <button type="button" data-provider="google"><i data-icon="google"></i>Google</button>
+            <button type="button" data-provider="phone"><i data-icon="phone"></i>Phone code</button>
+          </div>
+          <div class="auth-divider t-mono-label">Or sign up with email</div>
+          <form class="auth-form" novalidate>
+            <div class="auth-names">
+              <div class="auth-field">
+                <label class="t-mono-label" for="first">First name</label>
+                <div class="auth-input is-valid"><i data-icon="user"></i><input id="first" name="first" required value="Karim" autocomplete="given-name"><i class="auth-mark" data-icon="check"></i></div>
+                <p class="auth-error" id="first-error" hidden></p>
+              </div>
+              <div class="auth-field">
+                <label class="t-mono-label" for="last">Last name</label>
+                <div class="auth-input is-valid"><i data-icon="user"></i><input id="last" name="last" required value="Mostafa" autocomplete="family-name"><i class="auth-mark" data-icon="check"></i></div>
+                <p class="auth-error" id="last-error" hidden></p>
+              </div>
+            </div>
+            <div class="auth-field">
+              <label class="t-mono-label" for="email">Email</label>
+              <div class="auth-input is-invalid"><i data-icon="mail"></i><input id="email" name="email" type="email" value="karim.mostafa@gmail" autocomplete="email" required aria-invalid="true" aria-describedby="email-error"><i class="auth-mark" data-icon="check"></i></div>
+              <p class="auth-error" id="email-error"><span aria-hidden="true">×</span> Add a domain, e.g. name@gmail.com</p>
+            </div>
+            <div class="auth-field">
+              <label class="t-mono-label" for="mobile">Mobile</label>
+              <div class="auth-input"><span class="auth-prefix">🇪🇬 +20</span><input id="mobile" name="mobile" type="tel" value="101 234 5678" autocomplete="tel-national" required aria-describedby="mobile-hint mobile-error"></div>
+              <p class="auth-hint" id="mobile-hint">We send a 6-digit code to confirm it.</p>
+              <p class="auth-error" id="mobile-error" hidden></p>
+            </div>
+            <div class="auth-field">
+              <label class="t-mono-label" for="password">Password</label>
+              <div class="auth-input password-input"><i data-icon="lock"></i><input id="password" name="password" type="password" autocomplete="new-password" required aria-describedby="strength"><button class="auth-eye" type="button" aria-label="Show password" aria-pressed="false"><i data-icon="eye"></i></button></div>
+              <div class="auth-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <div class="auth-strength" id="strength" aria-live="polite"><span></span><span class="t-mono-data"></span></div>
+              <ul class="auth-checks" aria-label="Password requirements"><li>8+ characters</li><li>A number</li><li>A capital</li><li>A symbol</li></ul>
+            </div>
+            <div class="auth-options"><label><input name="terms" type="checkbox" checked required> I’m 21+ and agree to the Terms and the rental rules</label></div>
+            <p id="auth-error" class="auth-error" role="alert" hidden></p>
+            <button class="action-pill t-mono-button" type="submit">Create account <span><i data-icon="arrow-up-right"></i></span></button>
+          </form>
+          <p class="auth-switch">Already have an account? <a href="signin.html">Sign in</a></p>
+        </div>
+        <section id="documents-step" hidden aria-labelledby="documents-title">
+          <h1 class="t-h1" id="documents-title" tabindex="-1">ID &amp; licence</h1>
+          <p class="auth-intro">Add your documents for this demo, or continue to My Rentals.</p>
+          <form class="auth-form">
+            <label class="auth-upload">ID or passport<input type="file" accept="image/jpeg,image/png,application/pdf"></label>
+            <label class="auth-upload">Driving licence<input type="file" accept="image/jpeg,image/png,application/pdf"></label>
+            <p class="auth-note">Demo documents stay in this browser session.</p>
+            <button class="action-pill t-mono-button" type="submit">Continue to My Rentals <span><i data-icon="arrow-up-right"></i></span></button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Rentals | Wheelz</title>
+  <script src="js/theme.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/rentals.css">
+  <link rel="stylesheet" href="css/pages/account.css">
+  <script defer src="js/images.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/rentals.js"></script>
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <script defer src="js/motion.js"></script>
+</head>
+<body data-page="rentals">
+  <div data-node-id="23:30" data-name="07 — My Rentals" data-scene="default" class="page-07-my-rentals">
+    <nav data-node-id="4:37" data-name="NavBar" aria-label="Main navigation" class="nav-bar-2">
+      <a data-node-id="3:19" data-name="Logo" href="index.html" aria-label="Wheelz home" class="logo">
+        <div data-node-id="7:36" data-name="mark" class="mark">
+          <img alt="" src="assets/icons/mark.svg" class="asset-2">
+        </div>
+        <h3 data-node-id="3:18" class="copy-97">Wheelz</h3>
+      </a>
+      <div data-node-id="12:64" data-name="links" class="links">
+        <a data-node-id="12:65" href="results.html" class="copy-94">Cars</a>
+        <a data-node-id="12:66" href="index.html#pickup-points" class="copy-94">Pickup points</a>
+        <a data-node-id="12:67" href="index.html#faq" class="copy-94">How it works</a>
+        <a data-node-id="12:68" data-name="more" href="index.html#faq" class="more">
+          <p data-node-id="12:69" class="copy-94">Help</p>
+          <div data-node-id="12:70" data-name="icon/chev" class="icon-chev">
+            <img alt="" src="assets/icons/icon-chev.svg" class="asset-2">
+          </div>
+        </a>
+      </div>
+      <div data-node-id="12:72" data-name="actions" class="actions">
+        <button data-node-id="12:73" data-name="theme-toggle" type="button" aria-label="Toggle dark theme" data-theme-toggle class="theme-toggle-2">
+          <div data-node-id="12:74" data-name="icon/moon" class="icon-moon">
+            <img alt="" src="assets/icons/icon-moon.svg" class="asset-2">
+          </div>
+        </button>
+        <a data-node-id="3:24" data-name="Button/Primary" href="results.html" class="button-primary">
+          <p data-node-id="12:31" class="copy-3">Compare cars</p>
+          <div data-node-id="12:32" data-name="circle" class="circle">
+            <div data-node-id="12:33" data-name="icon/arrowUR" class="icon-arrow-ur">
+              <img alt="" src="assets/icons/icon-arrow-ur.svg" class="asset-2">
+            </div>
+          </div>
+        </a>
+      </div>
+    </nav>
+    <main data-node-id="23:62" data-name="Frame" class="frame-146">
+      <nav class="account-section-links" aria-label="Account sections"><a href="account.html">Account details</a><a href="billing.html">Billing</a><a href="rentals.html" aria-current="page">My Rentals</a></nav>
+      <div data-node-id="23:63" data-name="Frame" class="frame-17">
+        <div data-node-id="23:64" data-name="Frame" class="frame-147">
+          <div data-node-id="23:66" data-name="Frame" class="frame-11">
+            <div data-node-id="23:67" data-name="Ellipse" class="ellipse-3">
+              <img alt="" src="assets/icons/ellipse-2.svg" class="asset-2">
+            </div>
+            <p data-node-id="23:68" class="copy-18">MY RENTALS · SAVED ON THIS DEVICE</p>
+          </div>
+          <h1 data-node-id="23:65" class="layout-23">
+            <p class="copy-29">Your rentals</p>
+            <p class="copy-101">and saved cars</p>
+          </h1>
+        </div>
+        <div data-node-id="23:69" data-name="Frame" class="frame-148">
+          <div data-node-id="23:70" data-name="Frame" class="frame-213">
+            <p data-node-id="23:73" class="copy-76">Upcoming</p>
+            <div data-node-id="23:71" data-name="Frame" class="frame-214">
+              <p data-node-id="23:72" class="copy-125">1</p>
+            </div>
+          </div>
+          <div data-node-id="23:74" data-name="Frame" class="frame-215">
+            <p data-node-id="23:77" class="copy-46">Past</p>
+            <div data-node-id="23:75" data-name="Frame" class="frame-216">
+              <p data-node-id="23:76" class="copy-41">3</p>
+            </div>
+          </div>
+          <div data-node-id="23:78" data-name="Frame" class="frame-215">
+            <p data-node-id="23:81" class="copy-46">Saved</p>
+            <div data-node-id="23:79" data-name="Frame" class="frame-216">
+              <p data-node-id="23:80" class="copy-41">4</p>
+            </div>
+          </div>
+          <div data-node-id="23:82" data-name="Frame" class="frame-215">
+            <p data-node-id="23:85" class="copy-46">Cancelled</p>
+            <div data-node-id="23:83" data-name="Frame" class="frame-216">
+              <p data-node-id="23:84" class="copy-41">1</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-node-id="23:86" data-name="Upcoming" class="upcoming">
+        <div data-node-id="23:87" data-name="Frame" class="frame-217">
+          <img alt="Corniche side" src="assets/img/corniche-side.webp" class="asset-8" srcset="assets/img/corniche-side-380.webp 380w, assets/img/corniche-side-880.webp 880w, assets/img/corniche-side-1480.webp 1480w, assets/img/corniche-side-1760.webp 1760w" sizes="(max-width: 767px) 338px, 560px" decoding="async" fetchpriority="high">
+          <div data-node-id="23:88" data-name="Frame" class="frame-218">
+            <div data-node-id="23:89" data-name="Ellipse" class="ellipse-8">
+              <img alt="" src="assets/icons/ellipse-8.svg" class="asset-2">
+            </div>
+            <p data-node-id="23:90" class="copy-145">Pending host confirmation</p>
+          </div>
+        </div>
+        <div data-node-id="23:91" data-name="Frame" class="frame-219">
+          <div data-node-id="23:92" data-name="Frame" class="frame-220">
+            <p data-node-id="23:93" class="copy-146">VOUCHER WZ-1812-CC</p>
+            <h2 data-node-id="23:94" class="copy-147">Corniche Compact</h2>
+            <p data-node-id="23:95" class="copy-148">Sea Gate Rentals · Sidi Gaber Station, Gate 2</p>
+          </div>
+          <div data-node-id="23:106" data-name="Frame" class="frame-221">
+            <p data-node-id="23:107" class="copy-137">UNTIL PICKUP · FRI 18 DEC, 10:00</p>
+            <div data-node-id="23:96" data-name="Frame" class="frame-222">
+              <div data-node-id="23:97" data-name="Frame" class="frame-223">
+                <h2 data-node-id="23:98" class="copy-149">02</h2>
+                <p data-node-id="23:99" class="copy-13">days</p>
+              </div>
+              <div data-node-id="23:100" data-name="Frame" class="frame-223">
+                <h2 data-node-id="23:101" class="copy-149">14</h2>
+                <p data-node-id="23:102" class="copy-13">hours</p>
+              </div>
+              <div data-node-id="23:103" data-name="Frame" class="frame-223">
+                <h2 data-node-id="23:104" class="copy-149">36</h2>
+                <p data-node-id="23:105" class="copy-13">min</p>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:108" data-name="Frame" class="frame-224">
+            <div data-node-id="23:109" data-name="Frame" class="frame-136">
+              <p data-node-id="23:110" class="copy-150">Trip cost</p>
+              <p data-node-id="23:111" class="copy-12">EGP 2,650</p>
+            </div>
+            <div data-node-id="23:112" data-name="Frame" class="frame-136">
+              <p data-node-id="23:113" class="copy-150">Deposit</p>
+              <p data-node-id="23:114" class="copy-12">EGP 4,000</p>
+            </div>
+            <div data-node-id="23:115" data-name="Frame" class="frame-136">
+              <p data-node-id="23:116" class="copy-150">Cash due</p>
+              <p data-node-id="23:117" class="copy-12">EGP 6,650</p>
+            </div>
+          </div>
+          <div data-node-id="23:118" data-name="Frame" class="actions">
+            <button data-node-id="23:119" data-name="Button/Primary" type="button" class="button-primary">
+              <span data-node-id="I23:119;12:31" class="copy-3">Open voucher</span>
+              <div data-node-id="I23:119;12:32" data-name="circle" class="circle">
+                <div data-node-id="I23:119;12:33" data-name="icon/arrowUR" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-arrow-ur.svg" class="asset-2">
+                </div>
+              </div>
+            </button>
+            <div data-node-id="23:124" data-name="Frame" class="frame-225">
+              <div data-node-id="23:125" data-name="icon/trash" class="icon-arrow-ur">
+                <img alt="" src="assets/icons/icon-trash-2.svg" class="asset-2">
+              </div>
+              <p data-node-id="23:127" class="copy-53">Clear saved request</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-node-id="23:128" data-name="Frame" class="frame-226">
+        <div data-node-id="23:129" data-name="Frame" class="frame-79">
+          <h2 data-node-id="23:130" class="copy-151">Past rentals</h2>
+          <p data-node-id="23:131" class="copy-74">Download all receipts</p>
+        </div>
+        <div data-node-id="23:132" data-name="Frame" class="frame-227">
+          <div data-node-id="23:133" data-name="Frame" class="frame-228">
+            <img alt="Car suv white" src="assets/img/car-suv-white.webp" class="asset-5" srcset="assets/img/car-suv-white-180.webp 180w, assets/img/car-suv-white-420.webp 420w, assets/img/car-suv-white-840.webp 840w" sizes="(max-width: 767px) 180px, 180px" decoding="async" loading="lazy">
+          </div>
+          <div data-node-id="23:134" data-name="Frame" class="frame-229">
+            <h3 data-node-id="23:135" class="copy-35">Borg Family SUV</h3>
+            <p data-node-id="23:136" class="copy-23">2 – 5 Oct 2026 · 3 days</p>
+          </div>
+          <div data-node-id="23:137" data-name="Frame" class="frame-230">
+            <div data-node-id="23:138" data-name="Frame" class="actions">
+              <div data-node-id="23:139" data-name="Frame" class="frame-48">
+                <div data-node-id="23:140" data-name="icon/pin" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-pin-3.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:143" data-name="Frame" class="frame-3">
+                <p data-node-id="23:144" class="copy-9">Pickup</p>
+                <p data-node-id="23:145" class="copy-16">Borg El Arab Airport</p>
+              </div>
+            </div>
+            <div data-node-id="23:146" data-name="Frame" class="actions">
+              <div data-node-id="23:147" data-name="Frame" class="frame-48">
+                <div data-node-id="23:148" data-name="icon/gauge" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-gauge-4.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:150" data-name="Frame" class="frame-3">
+                <p data-node-id="23:151" class="copy-9">Driven</p>
+                <p data-node-id="23:152" class="copy-16">412 / 600 km</p>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:153" data-name="Frame" class="frame-231">
+            <p data-node-id="23:158" class="copy-44">EGP 7,350</p>
+            <div data-node-id="23:154" data-name="Frame" class="frame-232">
+              <div data-node-id="23:155" data-name="icon/check" class="icon-check">
+                <img alt="" src="assets/icons/icon-check.svg" class="asset-2">
+              </div>
+              <p data-node-id="23:157" class="copy-55">Deposit returned</p>
+            </div>
+          </div>
+          <button data-node-id="23:159" data-name="Button/Outline" type="button" class="button-outline">
+            <span data-node-id="I23:159;12:43" class="copy-94">Rebook</span>
+          </button>
+        </div>
+        <div data-node-id="23:161" data-name="Frame" class="frame-227">
+          <div data-node-id="23:162" data-name="Frame" class="frame-228">
+            <img alt="Car red" src="assets/img/car-red.webp" class="asset-5" srcset="assets/img/car-red-180.webp 180w, assets/img/car-red-360.webp 360w, assets/img/car-red-440.webp 440w, assets/img/car-red-720.webp 720w, assets/img/car-red-880.webp 880w" sizes="(max-width: 767px) 346px, 427px" decoding="async" loading="lazy">
+          </div>
+          <div data-node-id="23:163" data-name="Frame" class="frame-229">
+            <h3 data-node-id="23:164" class="copy-35">Stanley City Hatch</h3>
+            <p data-node-id="23:165" class="copy-23">14 – 15 Aug 2026 · 1 day</p>
+          </div>
+          <div data-node-id="23:166" data-name="Frame" class="frame-230">
+            <div data-node-id="23:167" data-name="Frame" class="actions">
+              <div data-node-id="23:168" data-name="Frame" class="frame-48">
+                <div data-node-id="23:169" data-name="icon/pin" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-pin-3.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:172" data-name="Frame" class="frame-3">
+                <p data-node-id="23:173" class="copy-9">Pickup</p>
+                <p data-node-id="23:174" class="copy-16">San Stefano · private host</p>
+              </div>
+            </div>
+            <div data-node-id="23:175" data-name="Frame" class="actions">
+              <div data-node-id="23:176" data-name="Frame" class="frame-48">
+                <div data-node-id="23:177" data-name="icon/gauge" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-gauge-4.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:179" data-name="Frame" class="frame-3">
+                <p data-node-id="23:180" class="copy-9">Driven</p>
+                <p data-node-id="23:181" class="copy-16">96 / 120 km</p>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:182" data-name="Frame" class="frame-231">
+            <p data-node-id="23:187" class="copy-44">EGP 980</p>
+            <div data-node-id="23:183" data-name="Frame" class="frame-232">
+              <div data-node-id="23:184" data-name="icon/check" class="icon-check">
+                <img alt="" src="assets/icons/icon-check.svg" class="asset-2">
+              </div>
+              <p data-node-id="23:186" class="copy-55">Deposit returned</p>
+            </div>
+          </div>
+          <button data-node-id="23:188" data-name="Button/Outline" type="button" class="button-outline">
+            <span data-node-id="I23:188;12:43" class="copy-94">Rebook</span>
+          </button>
+        </div>
+        <div data-node-id="23:190" data-name="Frame" class="frame-227">
+          <div data-node-id="23:191" data-name="Frame" class="frame-228">
+            <img alt="Car black" src="assets/img/car-black.webp" class="asset-5" srcset="assets/img/car-black-180.webp 180w, assets/img/car-black-440.webp 440w, assets/img/car-black-880.webp 880w" sizes="(max-width: 767px) 180px, 180px" decoding="async" loading="lazy">
+          </div>
+          <div data-node-id="23:192" data-name="Frame" class="frame-229">
+            <h3 data-node-id="23:193" class="copy-35">Gleem Executive</h3>
+            <p data-node-id="23:194" class="copy-23">30 Jul 2026 · with driver</p>
+          </div>
+          <div data-node-id="23:195" data-name="Frame" class="frame-230">
+            <div data-node-id="23:196" data-name="Frame" class="actions">
+              <div data-node-id="23:197" data-name="Frame" class="frame-48">
+                <div data-node-id="23:198" data-name="icon/pin" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-pin-3.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:201" data-name="Frame" class="frame-3">
+                <p data-node-id="23:202" class="copy-9">Pickup</p>
+                <p data-node-id="23:203" class="copy-16">San Stefano</p>
+              </div>
+            </div>
+            <div data-node-id="23:204" data-name="Frame" class="actions">
+              <div data-node-id="23:205" data-name="Frame" class="frame-48">
+                <div data-node-id="23:206" data-name="icon/gauge" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-gauge-4.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="23:208" data-name="Frame" class="frame-3">
+                <p data-node-id="23:209" class="copy-9">Driven</p>
+                <p data-node-id="23:210" class="copy-16">Driver incl.</p>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:211" data-name="Frame" class="frame-231">
+            <p data-node-id="23:216" class="copy-44">EGP 3,200</p>
+            <div data-node-id="23:212" data-name="Frame" class="frame-232">
+              <div data-node-id="23:213" data-name="icon/check" class="icon-check">
+                <img alt="" src="assets/icons/icon-check.svg" class="asset-2">
+              </div>
+              <p data-node-id="23:215" class="copy-55">Completed</p>
+            </div>
+          </div>
+          <button data-node-id="23:217" data-name="Button/Outline" type="button" class="button-outline">
+            <span data-node-id="I23:217;12:43" class="copy-94">Rebook</span>
+          </button>
+        </div>
+      </div>
+      <div data-node-id="23:219" data-name="Frame" class="frame-233">
+        <div data-node-id="23:220" data-name="Frame" class="frame-46">
+          <div data-node-id="23:226" data-name="Frame" class="frame-134">
+            <h2 data-node-id="23:227" class="copy-139">Saved cars</h2>
+            <p data-node-id="23:228" class="copy-23">Your shortlist is stored in this browser — prices refresh for your dates.</p>
+          </div>
+          <button data-node-id="23:221" data-name="Button/Primary" type="button" class="button-primary">
+            <span data-node-id="I23:221;12:31" class="copy-3">Compare 3 cars</span>
+            <div data-node-id="I23:221;12:32" data-name="circle" class="circle">
+              <div data-node-id="I23:221;12:33" data-name="icon/arrowUR" class="icon-arrow-ur">
+                <img alt="" src="assets/icons/icon-arrow-ur.svg" class="asset-2">
+              </div>
+            </div>
+          </button>
+        </div>
+        <div data-node-id="23:229" data-name="Frame" class="frame-12">
+          <div data-node-id="23:230" data-name="CarCard" class="car-card-2">
+            <div data-node-id="I23:230;3:64" data-name="img" class="img">
+              <img alt="Car crossover blue" src="assets/img/car-crossover-blue.webp" class="asset-6" srcset="assets/img/car-crossover-blue-360.webp 360w, assets/img/car-crossover-blue-440.webp 440w, assets/img/car-crossover-blue-720.webp 720w, assets/img/car-crossover-blue-880.webp 880w" sizes="(max-width: 767px) 346px, 427px" decoding="async" loading="lazy">
+              <div data-node-id="I23:230;3:65" data-name="fav" class="fav-3">
+                <div data-node-id="I23:230;3:66" data-name="icon/heart" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-heart.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="I23:230;3:68" data-name="badge" class="badge-2">
+                <p data-node-id="I23:230;3:69" class="copy-4">PRIVATE HOST</p>
+              </div>
+            </div>
+            <div data-node-id="I23:230;3:70" data-name="body" class="body-2">
+              <div data-node-id="I23:230;3:71" data-name="Frame" class="frame-65">
+                <p data-node-id="I23:230;3:72" class="copy-62">Montaza Crossover</p>
+                <p data-node-id="I23:230;3:73" class="copy-9">SIDI GABER · 4.9 ★ (41)</p>
+              </div>
+              <div data-node-id="I23:230;3:74" data-name="specs" class="specs">
+                <div data-node-id="I23:230;3:75" data-name="spec1" class="spec1">
+                  <div data-node-id="I23:230;3:76" data-name="icon/gear" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gear.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:230;3:78" class="copy-84">Auto</p>
+                </div>
+                <div data-node-id="I23:230;3:79" data-name="spec2" class="spec1">
+                  <div data-node-id="I23:230;3:80" data-name="icon/users" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-users-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:230;3:84" class="copy-84">5 seats</p>
+                </div>
+                <div data-node-id="I23:230;3:85" data-name="spec3" class="spec1">
+                  <div data-node-id="I23:230;3:86" data-name="icon/gauge" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gauge-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:230;3:88" class="copy-84">180 km/day</p>
+                </div>
+              </div>
+              <div data-node-id="I23:230;3:89" data-name="divider" class="divider"></div>
+              <div data-node-id="I23:230;3:90" data-name="priceRow" class="frame-17">
+                <div data-node-id="I23:230;3:91" data-name="Frame" class="frame-92">
+                  <div data-node-id="I23:230;3:92" data-name="Frame" class="frame-93">
+                    <p data-node-id="I23:230;3:93" class="copy-35">EGP 1,850</p>
+                    <p data-node-id="I23:230;3:94" class="copy-23">/ day</p>
+                  </div>
+                  <p data-node-id="I23:230;3:95" class="copy-85">Trip EGP 3,700 · deposit EGP 5,000</p>
+                </div>
+                <div data-node-id="I23:230;3:96" data-name="go" class="go">
+                  <div data-node-id="I23:230;3:97" data-name="icon/arrow" class="icon-moon">
+                    <img alt="" src="assets/icons/icon-arrow-2.svg" class="asset-2">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:266" data-name="CarCard" class="car-card-2">
+            <div data-node-id="I23:266;3:64" data-name="img" class="img">
+              <img alt="Car van grey" src="assets/img/car-van-grey.webp" class="asset-6" srcset="assets/img/car-van-grey-360.webp 360w, assets/img/car-van-grey-440.webp 440w, assets/img/car-van-grey-720.webp 720w, assets/img/car-van-grey-880.webp 880w" sizes="(max-width: 767px) 346px, 427px" decoding="async" loading="lazy">
+              <div data-node-id="I23:266;3:65" data-name="fav" class="fav-3">
+                <div data-node-id="I23:266;3:66" data-name="icon/heart" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-heart.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="I23:266;3:68" data-name="badge" class="badge">
+                <p data-node-id="I23:266;3:69" class="copy-4">AGENCY</p>
+              </div>
+            </div>
+            <div data-node-id="I23:266;3:70" data-name="body" class="body-2">
+              <div data-node-id="I23:266;3:71" data-name="Frame" class="frame-65">
+                <p data-node-id="I23:266;3:72" class="copy-62">Agami Family Van</p>
+                <p data-node-id="I23:266;3:73" class="copy-9">BORG EL ARAB · 4.5 ★ (33)</p>
+              </div>
+              <div data-node-id="I23:266;3:74" data-name="specs" class="specs">
+                <div data-node-id="I23:266;3:75" data-name="spec1" class="spec1">
+                  <div data-node-id="I23:266;3:76" data-name="icon/gear" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gear.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:266;3:78" class="copy-84">Auto</p>
+                </div>
+                <div data-node-id="I23:266;3:79" data-name="spec2" class="spec1">
+                  <div data-node-id="I23:266;3:80" data-name="icon/users" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-users-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:266;3:84" class="copy-84">8 seats</p>
+                </div>
+                <div data-node-id="I23:266;3:85" data-name="spec3" class="spec1">
+                  <div data-node-id="I23:266;3:86" data-name="icon/gauge" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gauge-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:266;3:88" class="copy-84">200 km/day</p>
+                </div>
+              </div>
+              <div data-node-id="I23:266;3:89" data-name="divider" class="divider"></div>
+              <div data-node-id="I23:266;3:90" data-name="priceRow" class="frame-17">
+                <div data-node-id="I23:266;3:91" data-name="Frame" class="frame-92">
+                  <div data-node-id="I23:266;3:92" data-name="Frame" class="frame-93">
+                    <p data-node-id="I23:266;3:93" class="copy-35">EGP 2,150</p>
+                    <p data-node-id="I23:266;3:94" class="copy-23">/ day</p>
+                  </div>
+                  <p data-node-id="I23:266;3:95" class="copy-85">Trip EGP 4,300 · deposit EGP 6,000</p>
+                </div>
+                <div data-node-id="I23:266;3:96" data-name="go" class="go">
+                  <div data-node-id="I23:266;3:97" data-name="icon/arrow" class="icon-moon">
+                    <img alt="" src="assets/icons/icon-arrow-2.svg" class="asset-2">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-node-id="23:302" data-name="CarCard" class="car-card-2">
+            <div data-node-id="I23:302;3:64" data-name="img" class="img">
+              <img alt="Car red" src="assets/img/car-red.webp" class="asset-6" srcset="assets/img/car-red-180.webp 180w, assets/img/car-red-360.webp 360w, assets/img/car-red-440.webp 440w, assets/img/car-red-720.webp 720w, assets/img/car-red-880.webp 880w" sizes="(max-width: 767px) 346px, 427px" decoding="async" loading="lazy">
+              <div data-node-id="I23:302;3:65" data-name="fav" class="fav-3">
+                <div data-node-id="I23:302;3:66" data-name="icon/heart" class="icon-arrow-ur">
+                  <img alt="" src="assets/icons/icon-heart.svg" class="asset-2">
+                </div>
+              </div>
+              <div data-node-id="I23:302;3:68" data-name="badge" class="badge-2">
+                <p data-node-id="I23:302;3:69" class="copy-4">PRIVATE HOST</p>
+              </div>
+            </div>
+            <div data-node-id="I23:302;3:70" data-name="body" class="body-2">
+              <div data-node-id="I23:302;3:71" data-name="Frame" class="frame-65">
+                <p data-node-id="I23:302;3:72" class="copy-62">Stanley City Hatch</p>
+                <p data-node-id="I23:302;3:73" class="copy-9">SAN STEFANO · 4.6 ★ (58)</p>
+              </div>
+              <div data-node-id="I23:302;3:74" data-name="specs" class="specs">
+                <div data-node-id="I23:302;3:75" data-name="spec1" class="spec1">
+                  <div data-node-id="I23:302;3:76" data-name="icon/gear" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gear.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:302;3:78" class="copy-84">Manual</p>
+                </div>
+                <div data-node-id="I23:302;3:79" data-name="spec2" class="spec1">
+                  <div data-node-id="I23:302;3:80" data-name="icon/users" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-users-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:302;3:84" class="copy-84">4 seats</p>
+                </div>
+                <div data-node-id="I23:302;3:85" data-name="spec3" class="spec1">
+                  <div data-node-id="I23:302;3:86" data-name="icon/gauge" class="icon-chev">
+                    <img alt="" src="assets/icons/icon-gauge-2.svg" class="asset-2">
+                  </div>
+                  <p data-node-id="I23:302;3:88" class="copy-84">120 km/day</p>
+                </div>
+              </div>
+              <div data-node-id="I23:302;3:89" data-name="divider" class="divider"></div>
+              <div data-node-id="I23:302;3:90" data-name="priceRow" class="frame-17">
+                <div data-node-id="I23:302;3:91" data-name="Frame" class="frame-92">
+                  <div data-node-id="I23:302;3:92" data-name="Frame" class="frame-93">
+                    <p data-node-id="I23:302;3:93" class="copy-35">EGP 980</p>
+                    <p data-node-id="I23:302;3:94" class="copy-23">/ day</p>
+                  </div>
+                  <p data-node-id="I23:302;3:95" class="copy-85">Trip EGP 1,960 · deposit EGP 3,000</p>
+                </div>
+                <div data-node-id="I23:302;3:96" data-name="go" class="go">
+                  <div data-node-id="I23:302;3:97" data-name="icon/arrow" class="icon-moon">
+                    <img alt="" src="assets/icons/icon-arrow-2.svg" class="asset-2">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer data-node-id="4:86" data-name="Footer" id="contact" class="footer-2">
+      <div data-node-id="4:39" data-name="top" class="top">
+        <div data-node-id="4:40" data-name="Frame" class="frame-18">
+          <a data-node-id="4:41" data-name="Logo" href="index.html" aria-label="Wheelz home" class="logo">
+            <div data-node-id="I4:41;7:36" data-name="mark" class="mark">
+              <img alt="" src="assets/icons/mark.svg" class="asset-2">
+            </div>
+            <p data-node-id="I4:41;3:18" class="copy-64">Wheelz</p>
+          </a>
+          <p data-node-id="4:57" class="copy-65">Daily car rentals in Alexandria with the deposit, mileage and pickup in view before you reserve.</p>
+          <div data-node-id="4:58" data-name="Frame" class="frame-72">
+            <p data-node-id="4:59" class="copy-66">Email for rate updates</p>
+            <div data-node-id="4:60" data-name="Frame" class="frame-73">
+              <p data-node-id="4:61" class="copy-57">Subscribe</p>
+            </div>
+          </div>
+        </div>
+        <div data-node-id="4:62" data-name="Frame" class="frame-74">
+          <div data-node-id="4:63" data-name="Frame" class="frame-75">
+            <p data-node-id="4:64" class="copy-67">PICKUP GUIDE</p>
+            <a data-node-id="4:65" href="results.html?pickup=sidi-gaber" class="copy-68">Sidi Gaber Station</a>
+            <a data-node-id="4:66" href="results.html?pickup=borg-el-arab" class="copy-68">Borg El Arab Airport</a>
+            <a data-node-id="4:67" href="results.html?pickup=san-stefano" class="copy-68">San Stefano</a>
+            <a data-node-id="4:68" href="index.html#faq" class="copy-68">Meeting a private host</a>
+          </div>
+          <div data-node-id="4:69" data-name="Frame" class="frame-75">
+            <p data-node-id="4:70" class="copy-67">RENTAL RULES</p>
+            <a data-node-id="4:71" href="vehicle.html#policies" class="copy-68">Deposits &amp; refunds</a>
+            <a data-node-id="4:72" href="vehicle.html#policies" class="copy-68">Mileage allowance</a>
+            <a data-node-id="4:73" href="vehicle.html#policies" class="copy-68">Late returns</a>
+            <a data-node-id="4:74" href="vehicle.html#policies" class="copy-68">Driver requirements</a>
+          </div>
+          <div data-node-id="4:75" data-name="Frame" class="frame-75">
+            <p data-node-id="4:76" class="copy-67">SUPPORT</p>
+            <a data-node-id="4:77" href="index.html#faq" class="copy-68">Help centre</a>
+            <a data-node-id="4:78" href="index.html#contact" class="copy-68">Contact us</a>
+            <a data-node-id="4:79" href="tel:+2035550199" class="copy-68">+20 3 555 0199</a>
+            <a data-node-id="4:80" href="rentals.html" class="copy-68">Cancel a request</a>
+          </div>
+        </div>
+      </div>
+      <div data-node-id="4:85" data-name="Rectangle" class="rectangle-10"></div>
+      <div data-node-id="4:82" data-name="bottom" class="bottom">
+        <p data-node-id="4:83" class="copy-69">© 2026 Wheelz · Alexandria University Web Programming project</p>
+        <p data-node-id="4:84" class="copy-69">All listings, prices and reviews are fictional demo fixtures.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

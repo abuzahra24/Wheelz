@@ -1,0 +1,67 @@
+:root {
+  --bg: #F8F8F4;
+  --surface: #FFFFFF;
+  --surface-2: #EFEFE9;
+  --surface-3: #E6E7E0;
+  --ink: #161918;
+  --ink-muted: #5C615D;
+  --ink-subtle: #8A8F8A;
+  --line: #E1E2DB;
+  --brand: #303F69;
+  --brand-text: var(--brand);
+  --brand-soft: #E4E8F2;
+  --on-brand: #FFFFFF;
+  --accent: #E8F85C;
+  --on-accent: #161918;
+  --inverse: #161918;
+  --on-inverse: #F6F7F1;
+  --success: #1F7A4D;
+  --danger: #C0392B;
+  --danger-soft: #FBE9E6;
+  --warning-soft: #FFF6D6;
+  --logo: #303F69;
+  --font-body: "Inter", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --shadow-float: 0 24px 48px -8px rgba(23,26,23,0.12), 0 4px 12px 0 rgba(23,26,23,0.06);
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #151817;
+  --surface: #1C201E;
+  --surface-2: #232826;
+  --surface-3: #2C322F;
+  --ink: #F6F7F1;
+  --ink-muted: #A6ABA5;
+  --ink-subtle: #909891;
+  --line: #2E3431;
+  --brand: #3A4C80;
+  --brand-text: #BDCFFF;
+  --brand-soft: #212A42;
+  --on-brand: #FFFFFF;
+  --accent: #E8F85C;
+  --on-accent: #161918;
+  --inverse: #F6F7F1;
+  --on-inverse: #161918;
+  --on-inverse-muted: #525A53;
+  --success: #5FD39A;
+  --danger: #FF7A6B;
+  --danger-soft: #3A1F1C;
+  --warning-soft: #3A341C;
+  --logo: #F6F7F1;
+  color-scheme: dark;
+}
+
+.t-display-xl { font: 500 84px/86px var(--font-body); letter-spacing: -0.055em; }
+.t-display-l { font: 500 64px/66px var(--font-body); letter-spacing: -0.05em; }
+.t-h1 { font: 500 52px/56px var(--font-body); letter-spacing: -0.045em; }
+.t-h2 { font: 500 36px/40px var(--font-body); letter-spacing: -0.035em; }
+.t-h3 { font: 500 24px/30px var(--font-body); letter-spacing: -0.025em; }
+.t-h4 { font: 500 18px/24px var(--font-body); letter-spacing: -0.015em; }
+.t-body-l { font: 400 18px/28px var(--font-body); letter-spacing: -0.01em; }
+.t-body-m { font: 400 16px/24px var(--font-body); letter-spacing: -0.008em; }
+.t-body-s { font: 400 14px/20px var(--font-body); letter-spacing: -0.005em; }
+.t-label-m { font: 500 15px/20px var(--font-body); letter-spacing: -0.008em; }
+.t-mono-label { font: 400 12px/16px var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.t-mono-data { font: 500 14px/20px var(--font-mono); letter-spacing: 0em; }
+.t-mono-button { font: 500 13px/16px var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }

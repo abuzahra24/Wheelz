@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Wheelz</title>
+  <script src="js/theme.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/signin.css">
+  <script defer src="js/images.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/signin.js"></script>
+  <link rel="stylesheet" href="css/motion.css">
+  <script defer src="js/motion.js"></script>
+</head>
+<body data-page="signin">
+  <main class="auth-layout">
+    <aside class="auth-art signin-art" aria-label="Wheelz rental preview">
+      <img class="auth-photo" src="assets/img/hero-corniche.webp" alt="Silver car driving beside the Mediterranean in Alexandria" srcset="assets/img/hero-corniche-380.webp 380w, assets/img/hero-corniche-620.webp 620w, assets/img/hero-corniche-760.webp 760w, assets/img/hero-corniche-1500.webp 1500w, assets/img/hero-corniche-3000.webp 3000w" sizes="(max-width: 767px) 370px, 680px" decoding="async" fetchpriority="high">
+      <a href="index.html" class="auth-logo" aria-label="Wheelz home"><img src="assets/logo.svg" alt="Wheelz"></a>
+      <p class="t-display-l auth-headline">Pick up where <span>you left off</span></p>
+      <div class="auth-art-bottom">
+        <p class="auth-quote"><span class="auth-initial">K</span> “Keys in 10 minutes at the station.” — Karim</p>
+        <div class="auth-preview">
+          <div class="auth-preview-car"><img src="assets/img/car-silver.webp" alt="" srcset="assets/img/car-silver-80.webp 80w, assets/img/car-silver-160.webp 160w, assets/img/car-silver-200.webp 200w, assets/img/car-silver-420.webp 420w, assets/img/car-silver-840.webp 840w, assets/img/car-silver-1320.webp 1320w" sizes="(max-width: 767px) 0px, 72px" decoding="async"><div><div class="t-mono-label">Upcoming · WZ-1812-CC</div><strong>Corniche Compact</strong></div></div>
+          <div class="auth-preview-time"><strong>Fri 18 Dec · 10:00</strong><span>Sidi Gaber · Gate 2</span></div>
+        </div>
+      </div>
+    </aside>
+    <section class="auth-content">
+      <div class="auth-panel">
+        <a class="auth-back" href="index.html"><i data-icon="arrow-left"></i> Back to home</a>
+        <h1 class="t-h1">Welcome back</h1>
+        <p class="auth-intro">Sign in to see your vouchers, saved cars and deposit status.</p>
+        <div class="auth-providers">
+          <button type="button" data-provider="google"><i data-icon="google"></i>Google</button>
+          <button type="button" data-provider="phone"><i data-icon="phone"></i>Phone code</button>
+        </div>
+        <div class="auth-divider t-mono-label">Or with email</div>
+        <form class="auth-form" novalidate>
+          <div class="auth-field">
+            <label class="t-mono-label" for="email">Email</label>
+            <div class="auth-input is-valid"><i data-icon="mail"></i><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><i class="auth-mark" data-icon="check"></i></div>
+            <p class="auth-error" id="email-error" hidden></p>
+          </div>
+          <div class="auth-field">
+            <label class="t-mono-label" for="password">Password</label>
+            <div class="auth-input password-input"><i data-icon="lock"></i><input id="password" name="password" type="password" autocomplete="current-password" required><button class="auth-eye" type="button" aria-label="Show password" aria-pressed="false"><i data-icon="eye"></i></button></div>
+          </div>
+          <div class="auth-options"><label><input name="remember" type="checkbox" checked> Keep me signed in on this device</label><button type="button" class="auth-link" id="forgot">Forgot password?</button></div>
+          <p id="auth-error" class="auth-error" role="alert" hidden></p>
+          <button class="action-pill t-mono-button" type="submit">Sign in <span><i data-icon="arrow-up-right"></i></span></button>
+        </form>
+        <p class="auth-switch">New to Wheelz? <a href="signup.html">Create an account</a></p>
+        <p class="auth-note"><i data-icon="shield"></i> Portfolio prototype — sign-in is simulated in this browser only; no real accounts are created.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
